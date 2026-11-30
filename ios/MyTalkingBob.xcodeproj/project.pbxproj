@@ -1,0 +1,292 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 54;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		B00000000000000000000001 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000000000000000000001 /* AppDelegate.swift */; };
+		B00000000000000000000002 /* AppSettings.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000000000000000000002 /* AppSettings.swift */; };
+		B00000000000000000000003 /* TaskModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000000000000000000003 /* TaskModels.swift */; };
+		B00000000000000000000004 /* WebSocketClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000000000000000000004 /* WebSocketClient.swift */; };
+		B00000000000000000000005 /* ServerClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000000000000000000005 /* ServerClient.swift */; };
+		B00000000000000000000006 /* SpeechCaptureService.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000000000000000000006 /* SpeechCaptureService.swift */; };
+		B00000000000000000000007 /* CallManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000000000000000000007 /* CallManager.swift */; };
+		B00000000000000000000008 /* BackgroundKeepAlive.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000000000000000000008 /* BackgroundKeepAlive.swift */; };
+		B00000000000000000000009 /* BobCharacterView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000000000000000000009 /* BobCharacterView.swift */; };
+		B00000000000000000000010 /* MainViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000000000000000000010 /* MainViewController.swift */; };
+		B00000000000000000000011 /* SettingsViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000000000000000000011 /* SettingsViewController.swift */; };
+		B00000000000000000000012 /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = F00000000000000000000012 /* LaunchScreen.storyboard */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		F00000000000000000000000 /* MyTalkingBob.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = MyTalkingBob.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		F00000000000000000000001 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		F00000000000000000000002 /* AppSettings.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppSettings.swift; sourceTree = "<group>"; };
+		F00000000000000000000003 /* TaskModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TaskModels.swift; sourceTree = "<group>"; };
+		F00000000000000000000004 /* WebSocketClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WebSocketClient.swift; sourceTree = "<group>"; };
+		F00000000000000000000005 /* ServerClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ServerClient.swift; sourceTree = "<group>"; };
+		F00000000000000000000006 /* SpeechCaptureService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SpeechCaptureService.swift; sourceTree = "<group>"; };
+		F00000000000000000000007 /* CallManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CallManager.swift; sourceTree = "<group>"; };
+		F00000000000000000000008 /* BackgroundKeepAlive.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BackgroundKeepAlive.swift; sourceTree = "<group>"; };
+		F00000000000000000000009 /* BobCharacterView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BobCharacterView.swift; sourceTree = "<group>"; };
+		F00000000000000000000010 /* MainViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainViewController.swift; sourceTree = "<group>"; };
+		F00000000000000000000011 /* SettingsViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsViewController.swift; sourceTree = "<group>"; };
+		F00000000000000000000014 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
+		F00000000000000000000013 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		A00000000000000000000001 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		G00000000000000000000001 = {
+			isa = PBXGroup;
+			children = (
+				G00000000000000000000002 /* MyTalkingBob */,
+				G00000000000000000000003 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		G00000000000000000000002 /* MyTalkingBob */ = {
+			isa = PBXGroup;
+			children = (
+				F00000000000000000000001 /* AppDelegate.swift */,
+				F00000000000000000000013 /* Info.plist */,
+				F00000000000000000000012 /* LaunchScreen.storyboard */,
+				G00000000000000000000004 /* Models */,
+				G00000000000000000000005 /* Services */,
+				G00000000000000000000006 /* UI */,
+			);
+			path = MyTalkingBob;
+			sourceTree = "<group>";
+		};
+		G00000000000000000000003 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				F00000000000000000000000 /* MyTalkingBob.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		G00000000000000000000004 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				F00000000000000000000002 /* AppSettings.swift */,
+				F00000000000000000000003 /* TaskModels.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		G00000000000000000000005 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				F00000000000000000000004 /* WebSocketClient.swift */,
+				F00000000000000000000005 /* ServerClient.swift */,
+				F00000000000000000000006 /* SpeechCaptureService.swift */,
+				F00000000000000000000007 /* CallManager.swift */,
+				F00000000000000000000008 /* BackgroundKeepAlive.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		G00000000000000000000006 /* UI */ = {
+			isa = PBXGroup;
+			children = (
+				F00000000000000000000009 /* BobCharacterView.swift */,
+				F00000000000000000000010 /* MainViewController.swift */,
+				F00000000000000000000011 /* SettingsViewController.swift */,
+			);
+			path = UI;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		T00000000000000000000001 /* MyTalkingBob */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = C00000000000000000000002 /* Build configuration list for PBXNativeTarget "MyTalkingBob" */;
+			buildPhases = (
+				S00000000000000000000001 /* Sources */,
+				A00000000000000000000001 /* Frameworks */,
+				R00000000000000000000001 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = MyTalkingBob;
+			productName = MyTalkingBob;
+			productReference = F00000000000000000000000 /* MyTalkingBob.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		P00000000000000000000001 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1500;
+				LastUpgradeCheck = 1500;
+				TargetAttributes = {
+					T00000000000000000000001 = {
+						CreatedOnToolsVersion = 15.0;
+					};
+				};
+			};
+			buildConfigurationList = C00000000000000000000001 /* Build configuration list for PBXProject "MyTalkingBob" */;
+			compatibilityVersion = "Xcode 13.0";
+			developmentRegion = ru;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				ru,
+				en,
+				Base,
+			);
+			mainGroup = G00000000000000000000001;
+			productRefGroup = G00000000000000000000003 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				T00000000000000000000001 /* MyTalkingBob */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		R00000000000000000000001 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B00000000000000000000012 /* LaunchScreen.storyboard in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		S00000000000000000000001 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B00000000000000000000001 /* AppDelegate.swift in Sources */,
+				B00000000000000000000002 /* AppSettings.swift in Sources */,
+				B00000000000000000000003 /* TaskModels.swift in Sources */,
+				B00000000000000000000004 /* WebSocketClient.swift in Sources */,
+				B00000000000000000000005 /* ServerClient.swift in Sources */,
+				B00000000000000000000006 /* SpeechCaptureService.swift in Sources */,
+				B00000000000000000000007 /* CallManager.swift in Sources */,
+				B00000000000000000000008 /* BackgroundKeepAlive.swift in Sources */,
+				B00000000000000000000009 /* BobCharacterView.swift in Sources */,
+				B00000000000000000000010 /* MainViewController.swift in Sources */,
+				B00000000000000000000011 /* SettingsViewController.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXVariantGroup section */
+		F00000000000000000000012 /* LaunchScreen.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				F00000000000000000000014 /* Base */,
+			);
+			name = LaunchScreen.storyboard;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
+
+/* Begin XCBuildConfiguration section */
+		D00000000000000000000001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ARCHS = arm64;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				IPHONEOS_DEPLOYMENT_TARGET = 12.0;
+				ONLY_ACTIVE_ARCH = NO;
+				SDKROOT = iphoneos;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		D00000000000000000000002 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ARCHS = arm64;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 12.0;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		D00000000000000000000003 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				INFOPLIST_FILE = MyTalkingBob/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 12.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.mytalkingbob.hub;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		D00000000000000000000004 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				INFOPLIST_FILE = MyTalkingBob/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 12.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.mytalkingbob.hub;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		C00000000000000000000001 /* Build configuration list for PBXProject "MyTalkingBob" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D00000000000000000000001 /* Debug */,
+				D00000000000000000000002 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		C00000000000000000000002 /* Build configuration list for PBXNativeTarget "MyTalkingBob" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D00000000000000000000003 /* Debug */,
+				D00000000000000000000004 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = P00000000000000000000001 /* Project object */;
+}
